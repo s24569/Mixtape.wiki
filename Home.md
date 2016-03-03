@@ -1,0 +1,1 @@
+The goal of this project is to give the average user the ability to create, market, and sell their music.
